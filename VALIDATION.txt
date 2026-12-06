@@ -1,0 +1,19 @@
+Validation completed December 6, 2026
+
+- Backend: 12 integration tests passed in 3.12 seconds against PostgreSQL.
+- Frontend: npm production build passed; npm install reported 0 vulnerabilities.
+- Browser: student login; reservation INSERT; purpose UPDATE; cancellation;
+  waitlist DELETE; staff room INSERT; building-filtered SELECT verified.
+- Browser console: no error entries at final inspection.
+- Responsive layout: document width matched viewport at 390 px and 1440 px.
+- Database: clean SQL dump restored successfully into a new database.
+- Restored counts: 14 users, 5 buildings, 20 rooms, 420 slots,
+  13 reservations, 5 waitlist entries.
+- Restored status consistency query: 0 inconsistencies.
+- Restored slot overlap query: 0 overlaps.
+- Initialization tested for a new database and refusal to overwrite existing tables.
+- Existing campus_room_reservation Phase 2 database was left unchanged.
+
+Screenshots show actual local UI test actions. The clean dump intentionally
+starts before those demonstration actions. No external hosting, GitHub upload,
+PDF application manual, or Phase 3 video was created by this code task.
